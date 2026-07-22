@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student_profile</title>
+</head>
+<body>
+    <h1>Deborah Jane Amongin</h1>
+    <p>I am a Biomedical Engineer with a passion for coding.<br>Joining this program was a great decision</p>
+    <img src="https://1drv.ms/i/c/dad8abd65374c869/IQAMWNJDiNF5QZ0MFLgUH-aHARpFlEpzF4vqCnPOg6E6hUQ" alt="Deborah Jane Amongin" width="500" height="600">
+    <!--list of my hobbies-->
+    <h2>My Hobbies</h2>
+        <ul>
+            <li>Reading</li>
+            <li>Sleeping</li>
+            <li>being happy</li>
+            <li>Solving complex tasks</li>
+        </ul>
+    <!-- table containing my friends names, age and residence-->
+<h3> Table containing my friends</h3>
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Residence</th>
+        </tr>
+        <tr>
+            <td>Immy</td>
+            <td>25</td>
+            <td>Mpererwe</td>
+        </tr>
+        <tr>
+            <td>Mariam</td>
+            <td>24</td>
+            <td>Bulenga</td>
+        </tr>
+        <tr>
+            <td>Cletus</td>
+            <td>28</td>
+            <td>Mukono</td>
+        </tr>
+    </table>
+
+    <button>Click Me</button>
+    <!--contact form-->
+    <h2>Contact Me</h2>
+    <form action="/submit_form" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    Use colspan or rowspan in your table to merge cells
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Residence</th>
+        </tr>
+        <tr>
+            <td rowspan="2">Immy</td>
+            <td>25</td>
+            <td>Mpererwe</td>
+        </tr>
+        <tr>
+            <td>26</td>
+            <td>Kampala</td>
+        </tr>
+        <tr>
+            <td colspan="2">Mariam</td>
+            <td>Bulenga</td>
+        </tr>
+
+</body>
+</html>

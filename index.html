@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<meta charset="UTF-8">
+<title>SafeBoda Uganda</title>
+<style>
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Helvetica, sans-serif; }
+/* Navigation */
+nav {
+  background-color: rgb(255,255,255);
+  display: flex;
+  align-items: center;
+  padding: 16px 48px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.logo img { height: 26px; }
+
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex: 1;
+  justify-content: center;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.nav-links a {
+  color: rgb(51,51,51);
+  text-decoration: none;
+  font-size: 16px;
+}
+.nav-links a:hover { color: #FF6B00; }
+.nav-links a.active { color: #FF6B00; }
+
+.flags-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.flag {
+  height: 18px;
+  border-radius: 8px;
+}
+
+.download-btn {
+  border: 2px solid #FF6B00;
+  color: #FF6B00;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+.download-btn:hover {
+  background-color: #FF6B00;
+  color: white;
+}
+/* Hero Section */
+.hero {
+  background-image: url(https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d3264fe029cced0c98006_HeroBG.svg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top:164px;
+  padding-bottom: 164px;
+
+}
+.hero-text{
+  flex: 1;
+  text-align: left;
+  padding-left: 40px;
+}
+.hero-text h1 { font-size: 40px; margin-bottom: 16px; }
+.hero-text p { font-size: 18px; max-width:600px ;
+margin: 0;
+}
+.hero img { 
+  flex: 1;
+  max-width: 500px;
+   border-radius: 8px;}
+   .h2{
+    font-size: 20px;
+    margin-bottom: 14px;
+    font-weight: bold;
+   }
+
+
+/* Features Section */
+.features {
+padding: 60px 48px;
+text-align: center;
+background-color: #ffffff;
+}
+.features-hero-img {
+    height: 100px;
+    margin-bottom: 30px;
+}
+.features h2 {
+    font-size: 30px;
+    color:#16324f;
+    font-weight: bold;
+    margin-bottom: 40px;
+    line-height: 1.3;
+}
+.feature-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+    .feature {
+        max-width: 220px;
+    }
+    .icon-box {
+      background-color: #ffefdd;
+        width: 90px;
+        height: 90px;
+        margin: 0 auto 16px auto;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        .icon-box img {
+            height: 40px;
+        }
+        .feature p {
+            font-size: 15px;
+            color: #444;
+        }
+}
+/* Thrive Section */
+.thrive-wrapper {
+  position: relative;
+  background-color: #fff5ea;
+  text-align: center;
+  padding-top: 40px;
+  overflow: hidden;
+}
+.div-block-3 {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+}
+.thrive-2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1A1A1A;
+  margin: 0 0 6px 0;
+}
+.thrive {
+  font-size: 60px;
+  font-weight: bold;
+  color: #FF8800;
+  margin: 0;
+}
+.image-11 {
+  width: 100%;
+  max-width: 1539px;
+  display: block;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+/*Services Section*/
+.services {
+  padding: 60px 24px;
+  text-align: center;
+}
+.services h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+.service-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+.service-display {
+  background-color: #FFF0E0;
+  width: 320px;
+  height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+.service-display img {
+  max-width: 70%;
+  max-height: 70%;
+}
+.service-list {
+  text-align: left;
+}
+.service-item {
+  font-weight: bold;
+  color: #999;
+  padding: 12px 0;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.service-item.active,
+.service-item:hover {
+  color: #ff8800;
+}
+/* Payments Section */
+.payments {
+  background-color: #fff5ea;
+  padding: 60px 48px;
+}
+.payments-section {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.columns-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+.column-7 {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+.image-12 {
+  max-width: 320px;
+  width: 100%;
+}
+.column-4 {
+  flex: 1;
+  min-width: 280px;
+  text-align: left;
+}
+.h6-sb {
+  font-size: 32px;
+  font-weight: bold;
+  color: #16324F;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+.bodybig-sb {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+}
+.primary-btn {
+  display: inline-block;
+  border: 1.5px solid #FF8800;
+  color: #FF8800;
+  padding: 14px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+.primary-btn:hover {
+  background-color: #FF8800;
+  color: white;
+}
+.blog-section {
+  background-color: #ffffff;
+  padding: 60px 48px;
+}
+.join-us {
+  background-color: #ffffff;
+  padding: 60px 48px;
+  text-align: center;
+}
+.join-us-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1A1A1A;
+  margin-bottom: 30px;
+}
+.join-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto 30px auto;
+}
+.join-card {
+  background-color: #FFF0E0;
+  flex: 1;
+  min-width: 260px;
+  max-width: 320px;
+  padding: 40px 24px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  transition: background-color 0.2s;
+}
+.join-card:hover {
+  background-color: #ffffff;
+}
+.join-card img {
+  height: 90px;
+}
+.join-card h1 {
+  font-size: 16px;
+  font-weight: normal;
+  color: #555;
+  line-height: 1.5;
+}
+.join-link {
+  color: #FF8800;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.join-link:hover {
+  text-decoration: underline;
+}
+.driver-note {
+  color: #FF8800;
+  font-size: 14px;
+  max-width: 700px;
+  margin: 0 auto 16px auto;
+  line-height: 1.5;
+}
+footer {
+  background-color: #ffffff;
+}
+.footer-top {
+  background-color: #ffffff;
+  background-image: url('https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d28bcb2fa758e2592d72f_Footer%20BG.svg');
+  background-position: center bottom;
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  padding: 48px 48px 60px 48px;
+}
+.footer-brand {
+  color: #FF8800;
+  font-weight: bold;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.footer-col h3 {
+  color: #1A1A1A;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+.footer-col a {
+  display: block;
+  color: #555;
+  text-decoration: none;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.footer-col a:hover { color: #FF8800; }
+.footer-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.footer-row a {
+  margin-bottom: 0;
+}
+.app-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.app-buttons img {
+  height: 40px;
+  width: fit-content;
+}
+
+.footer-social {
+  background-color: #FFF0E0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 32px;
+} 
+  
+.footer-social img {
+  height: 32px;
+  border-radius: 50%;
+}
+
+.footer-bottom {
+  background-color: #FFF7EE;
+  text-align: center;
+  padding: 30px;
+}
+.licensed-label {
+  font-weight: bold;
+  color: #1A1A1A;
+  margin-bottom: 10px;
+}
+.footer-bottom p {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">
+    <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d07362115daab7eefe2a9_Full%20Logo.svg" alt="SafeBoda logo">
+  </div>
+  <div class="nav-center">
+    <div class="nav-links">
+      <a href="#" class="active">Home</a>
+      <a href="#">SafeBoda for Business</a>
+      <a href="#">Payments</a>
+      <a href="#">About Us</a>
+      <a href="#">Our Blog</a>
+      <a href="#">FAQs</a>
+      <a href="#">Join Us</a>
+    </div>
+    <div class="flags-wrap">
+      <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/692ee8779d82707cb4f6dfc9_KLA.svg" alt="KLA" class="flag">
+      <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/65b125386685c718052dc121_NBO%20Flag.svg" alt="NBO" class="flag">
+    </div>
+  </div>
+  <a href="#" class="download-btn">DOWNLOAD APP</a>
+</nav>
+<!-- Add your other sections here -->
+ <section class="hero">
+  <div class="hero-text">
+    <h1>SafeBoda</h1>
+    <p>Driving Africa forward by transforming transportation and delivery services to be safe, affordable, and reliable.</p>
+    <div class="h2">Download App</div>
+      <div class="hero-download">
+        <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d1cdb6a1b2f1f5e934c21_Google%20Play%20BTN.svg" alt="Download on Google Play"></a>
+     <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d1cdb1a3a0351fb1ec4ea_App%20Store%20BTN.svg" alt="Download on App Store"></a>
+      </div>
+  </div>
+  <div class="hero-img">
+    <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/638479802fb3c683b95310e1_Country%3DNG%2C%20Version%3D02.png" alt="SafeBoda App" style="max-width: 100%; height: auto; margin-top: 20px;">
+  </div>
+<i class="fa fa-car"></i>
+</section>
+<section class="features">
+  <lottie-player
+  src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630da331a3b28404c6002d08_Car%20No%20Search.json"
+  background="transparent"
+  speed="1"
+  style="width: 260px; height: 140px; margin: 0 auto 30px auto;"
+  loop
+  autoplay>
+</lottie-player>
+  <h2>Now move the way you deserve<br>with our SafeCars</h2>
+  <div class="feature-grid">
+    <div class="feature">
+      <div class="icon-box">
+        <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630da3e46dee78d9704d880d_Cashless.svg" alt="Cashless icon">
+      </div>
+      <p>A cashless, no hassle experience, with SafeBoda wallet</p>
+    </div>
+    <div class="feature">
+      <div class="icon-box">
+        <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630da3e1b93ffd53638ca17f_Safe%20%26%20Convenient.svg" alt="Safe and convenient icon">
+      </div>
+      <p>Safe and convenient. Ride with trained, trusted drivers</p>
+    </div>
+    <div class="feature">
+      <div class="icon-box">
+        <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630da3e322283f2bc9c86a56_No%20Negotiations.svg" alt="No negotiations icon">
+      </div>
+      <p>No negotiations purely safe rides</p>
+    </div>
+  </div>
+</section>
+<div class="thrive-wrapper">
+  <div class="div-block-3">
+    <h1 class="thrive-2">Empowering Our Communities</h1>
+    <h1 class="thrive">TO&nbsp;THRIVE</h1>
+  </div>
+  <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/63848077ee7073417188e185_Version%3D02-p-1600.png" alt="SafeBoda riders" class="image-11">
+</div>
+<section class="services">
+  <h2>Our Services</h2>
+  <div class="service-layout">
+    <div class="service-display">
+      <lottie-player id="service-lottie"
+        src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d9b78082485c2dc8da203_Uganda_No%20shop%20and%20Food.json"
+        background="transparent"
+        speed="1"
+        style="width: 200px; height: 200px;"
+        loop
+        autoplay>
+      </lottie-player>
+      <img id="service-img" src="" alt="SafeBoda" style="display:none; max-width: 70%; max-height: 70%;">
+    </div>
+    <div class="service-list">
+      <div class="service-item active" onclick="showService(this, 'lottie', 'https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d9b78082485c2dc8da203_Uganda_No%20shop%20and%20Food.json')">All Services</div>
+      <div class="service-item" onclick="showService(this, 'img', 'https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/6375d49a6ebb2582b63817f2_Order%20a%20car.png')">Order a SafeCar</div>
+      <div class="service-item" onclick="showService(this, 'img', 'https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/6375d4b067fc64659e18f2e4_Order%20a%20Boda.png')">Order a SafeBoda</div>
+      <div class="service-item" onclick="showService(this, 'img', 'https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/6375d4bd3fad600af5408a86_Deliver%20Package.png')">Deliver Package</div>
+      <div class="service-item" onclick="showService(this, 'img', 'https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d976cb284c69f69a6475f_Pay%20Bills.webp')">Pay Bills</div>
+      <div class="service-item" onclick="showService(this, 'img', 'https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/6375d4cd211639eab4b8382d_Airtime%20%26%20Data.png')">Buy Airtime & Data</div>
+      <div class="service-item" onclick="showService(this, 'img', 'https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/6375d4d875f349f6b49b899a_Send%20Money.png')">Send Money</div>
+      <div class="service-item" onclick="showService(this, 'img', 'https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/6375d4e012412c3a9bfae940_Pay.png')">Pay</div>
+    </div>
+  </div>
+</section>
+<div class="payments">
+  <div class="payments-section">
+    <div class="columns-2">
+      <div class="column-7">
+        <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/6375d83112412cdbd4ff68b9_Payments.png" alt="SafeBoda payments app screen" class="image-12">
+      </div>
+      <div class="column-4">
+        <div class="h6-sb">SafeBoda Payments <br>&amp; Financial Services</div>
+        <div class="bodybig-sb">The quickest and safest way to pay, regulated by Bank of Uganda. Now you can quickly and conveniently make mobile payments for all your daily needs in one place, at the most affordable rates.</div>
+        <a href="#" class="primary-btn">LEARN MORE</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="blog-section">
+  <div class="payments-section">
+    <div class="columns-2">
+      <div class="column-7">
+        <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/6606bbdfe79846766d80f208_Blog.png" alt="SafeBoda blog" class="image-12">
+      </div>
+      <div class="column-4">
+        <div class="bodybig-sb">Want to delve deeper into SafeBoda? Stay updated with our blog and explore insightful articles from our community of experts.</div>
+        <a href="#" class="primary-btn">GO TO SAFEBODA BLOG</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="join-us">
+  <div class="join-us-title">Join Us</div>
+  <div class="join-cards">
+    <div class="join-card">
+      <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630daed42de75cd2f0926c5e_Career.svg" alt="Careers icon">
+      <h1>Join our talented team <br>and flourish</h1>
+      <a href="#" class="join-link">explore careers</a>
+    </div>
+    <div class="join-card">
+      <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/65bd2c221a27257c20dd7832_Driver.svg" alt="Driver icon">
+      <h1>Become a SafeBoda or SafeCar <br>driver and join our community</h1>
+      <a href="#" class="join-link">BECOME&nbsp;A&nbsp;DRIVER</a>
+    </div>
+    <div class="join-card">
+      <img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630daed468a00e44537547cd_Partner.svg" alt="Partner icon">
+      <h1>Sign up as an agent and <br>start earning</h1>
+      <a href="#" class="join-link">Become a partner</a>
+    </div>
+  </div>
+  <p class="driver-note"><strong>Only for drivers</strong>: If you have previously submitted your details as a driver and wish to update or correct your submission, please follow the link below</p>
+  <a href="#" class="join-link">UPDATE/ CORRECT MY DRIVER INFORMATION</a>
+</div>
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">SafeBoda</div>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3>Get in Touch</h3>
+        <div class="footer-row">
+          <span class="footer-icon">📍</span>
+          <a href="#">Kyebando - Kanyike Road</a>
+        </div>
+        <div class="footer-row">
+          <span class="footer-icon">📞</span>
+          <a href="#">0200 50 2050<br>0323 502050</a>
+        </div>
+        <div class="footer-row">
+          <span class="footer-icon">✉️</span>
+          <a href="mailto:support@safeboda.com">support@safeboda.com</a>
+        </div>
+        <div class="footer-row">
+          <span class="footer-icon">📄</span>
+          <a href="#">Our Blog</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Join SafeBoda</h3>
+        <a href="#">Careers</a>
+        <a href="#">Join as a driver</a>
+        <a href="#">Join as partner</a>
+        <a href="#">Join as Business</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Support</h3>
+        <a href="#">FAQs</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">SafeBoda for Business MOU</a>
+        <a href="#">Account Deletion Policy</a>
+        <a href="#">SafeCar Drivers online Training</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Download App</h3>
+        <div class="app-buttons">
+          <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d1cdb6a1b2f1f5e934c21_Google%20Play%20BTN.svg" alt="Google Play"></a>
+          <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d1cdb1a3a0351fb1ec4ea_App%20Store%20BTN.svg" alt="App Store"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-social">
+    <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d2d3ae5bd5a8226ddfced_TikTok.svg" alt="TikTok"></a>
+    <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d2d3a5de6f172e4cea6b7_YouTube.svg" alt="YouTube"></a>
+    <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/6358d1bda293473079e11458_WhatsApp.svg" alt="WhatsApp"></a>
+    <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d2d3a5de6f113e1cea6b2_Instagram.svg" alt="Instagram"></a>
+    <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d2d3aea4fdc78bfcf8415_Facebook.svg" alt="Facebook"></a>
+    <a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/65acec49470ea4639eb6c558_Twitter.svg" alt="Twitter"></a>
+  </div>
+  <div class="footer-bottom">
+    <p class="licensed-label">Licensed under</p>
+    <p>National Payment Systems (NPS) &middot; License by Bank of Uganda</p>
+    <p>Personal Data Protection Office (PDPO) under the National Information Technology Authority (NITA)</p>
+    <p>&copy; SafeBoda 2025, All rights reserved.</p>
+  </div>
+</footer>
+<script>
+function showService(el, type, url) {
+  const lottie = document.getElementById('service-lottie');
+  const img = document.getElementById('service-img');
+
+  if (type === 'lottie') {
+    lottie.load(url);
+    lottie.style.display = 'block';
+    img.style.display = 'none';
+  } else {
+    img.src = url;
+    img.style.display = 'block';
+    lottie.style.display = 'none';
+  }
+
+  document.querySelectorAll('.service-item').forEach(i => i.classList.remove('active'));
+  el.classList.add('active');
+}
+</script>
+ </body>    
+</html>
